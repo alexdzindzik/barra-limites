@@ -1,0 +1,6 @@
+{
+  "name": "barra-limites",
+  "version": "0.1.0",
+  "description": "Mostra o limite de 5 horas, o limite semanal, quando renovam e o gasto estimado da sessão acima da caixa de texto e na linha de status.",
+  "types": "./types/index.d.ts"
+}

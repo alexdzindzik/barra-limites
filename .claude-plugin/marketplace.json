@@ -1,0 +1,5 @@
+{
+  "name": "barra-limites",
+  "owner": { "name": "alexdzindzik" },
+  "plugins": [{ "name": "barra-limites", "source": "./" }]
+}
