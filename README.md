@@ -31,6 +31,13 @@ claude plugin install barra-limites --marketplace alexdzindzik/barra-limites
 
 No aplicativo de desktop, onde `/plugin` não roda: clique em + ao lado da caixa de texto, depois em Plugins, Add marketplace com `alexdzindzik/barra-limites`, e então Add plugin.
 
+Nas sessões na nuvem e nos projetos do claude.ai, o plugin não vem do repositório: essas sessões não adicionam marketplaces listados em um repositório. Adicione-o à sua conta:
+
+1. Abra [claude.ai/customize/plugins](https://claude.ai/customize/plugins).
+2. Adicione o marketplace `alexdzindzik/barra-limites`.
+3. Instale o plugin `barra-limites`.
+4. Comece uma sessão ou conversa nova no projeto. O plugin carrega quando ela começa.
+
 ## Uso
 
 O mod funciona sozinho depois de instalado. O comando `/barra-limites` esconde ou mostra a barra.
